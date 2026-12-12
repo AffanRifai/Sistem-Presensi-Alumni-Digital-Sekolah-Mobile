@@ -16,10 +16,10 @@ class ApiConfig {
     }
 
     if (kIsWeb) {
-      return 'http://192.168.100.13:8000/api/v1';
+      return 'http://192.168.1.138:8000/api/v1'; //isi dengan url domain yang digunakan untuk web
     }
 
-    return 'http://192.168.100.13:8000/api/v1';
+    return 'http://192.168.1.138:8000/api/v1'; //isi dengan url domain yang digunakan untuk web
   }
 
   static String get storageUrl {
